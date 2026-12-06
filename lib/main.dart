@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 //import 'task1.dart';
 //import 'task3.dart';
 import 'homework2.dart';
+import 'homework4_profile.dart';
 
 void main() {
   String name = 'Yulian';
@@ -13,7 +14,8 @@ void main() {
   print('Name: $name, Age: $age, Number: $number');
   print(age);
   check_Coffee();
-  runApp(const MainApp());
+  // runApp(const MainApp());
+  runApp(const ProfileApp()); // ДЗ: экран профиля
 }
 
 class MainApp extends StatelessWidget {
